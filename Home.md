@@ -1,1 +1,1 @@
-Welcome to the sayhanabi_forum wiki!
+欢迎来到花火学园程序组！
