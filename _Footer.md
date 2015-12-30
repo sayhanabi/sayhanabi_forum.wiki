@@ -1,0 +1,1 @@
+(C) 花火学园论坛。<https://say-hanabi.com>
